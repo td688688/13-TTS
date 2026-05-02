@@ -1,0 +1,11 @@
+PySide6
+PyYAML
+psutil
+sounddevice
+qwen-tts
+torch
+transformers
+accelerate
+librosa
+soundfile
+# qwen_tts dependencies updated for Generator implementation
